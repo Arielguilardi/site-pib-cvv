@@ -1,0 +1,92 @@
+/* RESET GERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff; /* cor de fundo padrão */
+  color: #333;
+}
+/* FIM - RESET GERAL */
+
+#logo{
+    width: 488px;
+    height: 104px;
+}
+
+/* MENU DE NAVEGAÇÃO */
+nav ul {
+  list-style: none;          /* tira as bolinhas */
+  display: flex;             /* coloca em linha */
+  justify-content: center;   /* centraliza horizontal */
+  gap: 75px;                 /* espaço entre itens */
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  text-decoration: none;     /* remove sublinhado */
+  color: #3a3a3a;               /* cor do texto */
+  font-weight: bold;
+  transition: color 0.3s;    /* efeito suave */
+}
+
+nav a:hover {
+  color: #000000;             /* muda cor ao passar o mouse */
+}
+/* FIM - MENU DE NAVEGAÇÃO */
+
+#conteinMenu {
+  display: flex;
+  align-items: center;   /* centraliza vertical */
+  width: 100%;
+}
+
+#acessibilidade {
+    /* Esqueci o baguio de colocar para direita */
+    margin-bottom: auto;
+    margin-left: auto;
+
+}
+
+#conteinMenu button {
+    margin-left: auto;
+    margin-right: 55px; 
+}
+
+header button {
+    width: 120px;
+    height: 40px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+header button:hover {
+  background: #bebebe;
+}
+
+#menu {
+    background-color: #3498db;
+    width: 1728px;
+    height: 151px;
+    
+}
+
+
+
+
+#conteudo {
+    background-color: #34495e;
+    height: 966px;
+
+    margin: auto 110px;
+}
